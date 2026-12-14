@@ -1,7 +1,6 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint5;
 using System;
 using System.IO;
-using System.Globalization;
 
 namespace Tyuiu.SerkovEA.Sprint5.Task1.V19.Lib
 {
@@ -16,7 +15,7 @@ namespace Tyuiu.SerkovEA.Sprint5.Task1.V19.Lib
                 {
                     double den = 3 * x + 0.5;
                     double res = den == 0 ? 0 : Math.Round(Math.Sin(x) + 2.0 / den - 2 * Math.Cos(x) * 2 * x, 2);
-                    string line = String.Format(CultureInfo.InvariantCulture, "|{0,5} | {1,8} |", x, res);
+                    string line = res.ToString().Replace(".", ",");
                     Console.WriteLine(line);
                     sw.WriteLine(line);
                 }

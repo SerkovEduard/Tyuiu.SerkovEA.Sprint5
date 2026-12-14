@@ -1,6 +1,5 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Tyuiu.SerkovEA.Sprint5.Task1.V19.Lib;
-using System;
 using System.IO;
 
 namespace Tyuiu.SerkovEA.Sprint5.Task1.V19.Test
